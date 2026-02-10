@@ -1,0 +1,160 @@
+{
+  "book_id": "latin_american_boom_lyric_poetry_love_mortality",
+  "title": "The Geography of Absence",
+  "tagline": "A translator haunted by a lost love follows a stranger into a garden where every silence has a price.",
+  "target_words": 70000,
+  "actual_words": 65351,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Translation of Loss",
+    "Haunted Cartography",
+    "Love as a Pending Verdict",
+    "Mortality's Slow Grammar"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Post Office of Dead Generals",
+      "words": 2723
+    },
+    {
+      "ch": 2,
+      "title": "The Botanical Garden Conspirator",
+      "words": 2723
+    },
+    {
+      "ch": 3,
+      "title": "The Philodendron's Confession",
+      "words": 2723
+    },
+    {
+      "ch": 4,
+      "title": "The Syntax of a Dying Father",
+      "words": 2723
+    },
+    {
+      "ch": 5,
+      "title": "The Torque of Unwritten Letters",
+      "words": 2723
+    },
+    {
+      "ch": 6,
+      "title": "The Colour of the Sea Itself",
+      "words": 2723
+    },
+    {
+      "ch": 7,
+      "title": "The Adhesive Rectangle of Silence",
+      "words": 2723
+    },
+    {
+      "ch": 8,
+      "title": "The Heron's Frozen Strike",
+      "words": 2723
+    },
+    {
+      "ch": 9,
+      "title": "Barcelona and the Moon",
+      "words": 2723
+    },
+    {
+      "ch": 10,
+      "title": "The Stagnant Pond Exhales",
+      "words": 2723
+    },
+    {
+      "ch": 11,
+      "title": "The Acid Etching on the Tongue",
+      "words": 2723
+    },
+    {
+      "ch": 12,
+      "title": "The Furious Initial 'E'",
+      "words": 2723
+    },
+    {
+      "ch": 13,
+      "title": "The Coordinate in the Pocket",
+      "words": 2723
+    },
+    {
+      "ch": 14,
+      "title": "The Night-Blooming Jasmine",
+      "words": 2723
+    },
+    {
+      "ch": 15,
+      "title": "The Ghost's Topographical Charts",
+      "words": 2723
+    },
+    {
+      "ch": 16,
+      "title": "The Bitter Lemon Tree",
+      "words": 2723
+    },
+    {
+      "ch": 17,
+      "title": "The Dragonfly's Blue Stitch",
+      "words": 2723
+    },
+    {
+      "ch": 18,
+      "title": "The Parenthesis in Time",
+      "words": 2723
+    },
+    {
+      "ch": 19,
+      "title": "The Muddy Syntax of Days",
+      "words": 2723
+    },
+    {
+      "ch": 20,
+      "title": "The Green Fistful of Generals",
+      "words": 2723
+    },
+    {
+      "ch": 21,
+      "title": "The Vines That Throttle Statues",
+      "words": 2723
+    },
+    {
+      "ch": 22,
+      "title": "The Gravitational Adjustment",
+      "words": 2723
+    },
+    {
+      "ch": 23,
+      "title": "The Faithful Satellite",
+      "words": 2723
+    },
+    {
+      "ch": 24,
+      "title": "The Empty Vessel and the Bull",
+      "words": 2723
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a letter from Elisa, the painter, describing the 'colour of the sea itself' she finally found, or failed to find.",
+      "Compose a chapter from Catalina's perspective, detailing the 'slow, undignified process' of her father's dying.",
+      "Create a vignette about the German combine harvester manual León is translating, finding latent poetry in a torque specification.",
+      "Write the brother's reply from Barcelona, after receiving Catalina's letter asking him not to come home."
+    ],
+    "technical": [
+      "Build an interactive map that visualizes the 'haunted cartography' of the novel, plotting letters sent, routes walked, and emotional coordinates.",
+      "Create a text generator that mimics the novel's lyrical, sensory prose style, trained on descriptions of decay, memory, and urban flora."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Julio Cortázar",
+      "Clarice Lispector",
+      "Pablo Neruda",
+      "Jorge Luis Borges"
+    ]
+  },
+  "cover_prompt": "A solitary translator stands at the threshold of an impossible garden, his hand hesitating over a rusted iron gate as spectral, translucent maps of a lost city bloom from the soil like ghostly flowers, [Detailed Scene & Context: within a labyrinthine botanical garden where pathways are lined with empty benches and whispering hedges shaped into untranslatable glyphs, the air thick with the silence between heartbeats and the scent of damp earth and forgotten paper], [Artistic Style & Medium: in the hauntingly poetic and surreal style of Remedios Varo, blending metaphysical precision with magical realism, rendered in exquisite oil painting with delicate glazes and fine brushwork], [Composition & Camera: book cover framing, a centered and intimate composition viewed from a low angle to emphasize the towering, surreal flora and the man's smallness within the vast garden, with a shallow depth of field], [Lighting & Color Palette: dramatic chiaroscuro lighting from a single, unseen moon, casting long, sharp shadows and illuminating the spectral maps with an ethereal cobalt and silver glow, against a palette of deep forest greens, bruised violets, and parchment yellows], [Quality & Technical Enforcers: masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev]."
+}
